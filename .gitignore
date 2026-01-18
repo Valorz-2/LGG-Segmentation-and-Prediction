@@ -2,3 +2,4 @@
 .env
 brain_tumour.zip
 /brain_tumour/
+*.pth
