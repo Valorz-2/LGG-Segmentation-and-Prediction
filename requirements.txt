@@ -1,0 +1,7 @@
+opencv-python-headless  # For image processing
+matplotlib              # For plotting results
+pandas                  # For handling file paths
+scikit-learn            # For splitting train/test data
+albumentations          # CRITICAL: Best library for image augmentation
+segmentation-models-pytorch # The industry secret weapon
+tqdm                    # Progress bars
